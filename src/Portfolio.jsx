@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Github, Linkedin, Mail, Phone, ExternalLink, Code2, Database, Cloud, Terminal, Cpu, FileCode, Award, GraduationCap, ChevronDown, Menu, X, MessageCircle, Send, Minimize2 } from 'lucide-react';
+import { Github, Linkedin, Mail, Phone, ExternalLink, Code2, Database, Cloud, Terminal,  FileCode, Award, GraduationCap, ChevronDown, Menu, X, MessageCircle, Send, Minimize2 } from 'lucide-react';
 
 const Portfolio = () => {
   const [cursorPos, setCursorPos] = useState({ x: 0, y: 0 });
